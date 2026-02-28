@@ -1,0 +1,82 @@
+body {
+  /* background: linear-gradient(0deg, #5f0979 15%, #3366b6 75%, #00d4ff 100%); */
+  padding: 0px;
+  margin: 0px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: bgChange 6s infinite alternate;
+}
+
+@keyframes bgChange {
+  25% {
+    background-color: #7a1499;
+  }
+  75% {
+    background-color: #234e93;
+  }
+
+  100% {
+    background-color: #26cef0;
+  }
+}
+.container {
+  border: none;
+  border-radius: 15px;
+  background-color: rgb(241, 241, 212);
+  height: auto;
+  width: 60vh;
+  box-shadow: 2px 2px 4px 4px;
+}
+
+.heading {
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid white;
+  margin-bottom: 20px;
+}
+.addtask {
+  display: flex;
+  justify-content: space-evenly;
+}
+input {
+  padding: 7px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+button {
+  border-radius: 8px;
+  text-align: center;
+  padding: 8px;
+  color: white;
+  font-weight: bold;
+  background-color: rgb(14, 186, 14);
+  font-size: 15px;
+}
+button:hover {
+  border: 1px solid black;
+  box-shadow: 2px 2px 2px 2px;
+}
+ul {
+  padding: 17px;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding: 6px;
+}
+
+#tasklist li button {
+  background-color: red;
+}
+
+#tasklist li button:hover {
+  background-color: darkred;
+}
